@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Agent runtime
+*.db
+agent.db
+
+# Sandbox directories
+sandbox_*/
+
+# Packaging
+dist/
+build/
+*.egg-info/
